@@ -1,14 +1,17 @@
-# MACE-MAIS
+<h1 align="center">MACE-MAIS</h1>
 
-**Official PyTorch implementation of**  
-**"An Interpretable Multimodal AI System for Predicting Major Adverse Cardiovascular Events from Comprehensive Patient Profiles
-"**
+<p align="center">An Interpretable Multimodal AI System for Predicting Major Adverse Cardiovascular Events from Comprehensive Patient Profiles</p>
 
----
+<p align="center">Official PyTorch implementation</p>
 
-## 🚀 Overview
+[Overview](#overview) · [Setup](#-setup) · [Usage Guide](#-usage-guide)
 
-**MACE-MAIS** is an end-to-end **interpretable multimodal AI system** for predicting **Major Adverse Cardiovascular Events (MACE)**. It integrates:
+**Workflow:** Prepare data and survival intervals → train a reasoning model → pretrain CMR images and extract embeddings → train and evaluate survival analysis.
+
+
+## Overview
+
+MACE-MAIS is an end-to-end interpretable multimodal AI system for predicting Major Adverse Cardiovascular Events (MACE). It integrates:
 
 - **Cardiovascular Magnetic Resonance (CMR)** imaging
 - **Electronic Health Records (EHR)**
