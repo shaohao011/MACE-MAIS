@@ -4,7 +4,9 @@
 
 <p align="center">Official PyTorch implementation</p>
 
-[Overview](#overview) · [Setup](#-setup) · [Usage Guide](#-usage-guide)
+**Published in [npj Digital Medicine](https://doi.org/10.1038/s41746-026-03008-3), 9, 934 (2026).**
+
+[Overview](#overview) · [Setup](#-setup) · [Usage Guide](#-usage-guide) · [Citation](#citation)
 
 **Workflow:** Prepare data and survival intervals → train a reasoning model → pretrain CMR images and extract embeddings → train and evaluate survival analysis.
 
@@ -98,3 +100,18 @@ bash do_train_survival.sh
 ---
 
 
+## Citation
+
+If you use this code, please cite:
+
+```bibtex
+@article{rui2026mace,
+title = {Predicting major adverse cardiovascular events from incomplete clinical data through interpretable multimodal {AI} system},
+author = {Rui, Shaohao and Xiang, Jinyi and Su, Haoyang and Gao, Yifan and Chen, Xingyu and Yin, Tingxuan and Zhao, Lei and Wang, Xiaosong and Wu, Lian-Ming},
+journal = {npj Digital Medicine},
+volume = {9},
+pages = {934},
+year = {2026},
+doi = {10.1038/s41746-026-03008-3}
+}
+```
